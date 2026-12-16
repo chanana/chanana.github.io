@@ -1,7 +1,9 @@
 ---
-draft: false
-when: "Sunday, Jun 23rd, 2024"
-where:
-  first: "Avon Gardens"
-  second: "6259 E County Rd 91 N, Avon, IN"
+title: Home
 ---
+
+I'm a Research Engineer @ Lilly where I am trying to revolutionize how ADMETox works with data. I was previously at Enveda, building tools to unlock nature's chemistry.
+
+I am a serial dilettante currently interested in keyboards and Pokémon.
+
+Cheers!
